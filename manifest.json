@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "id": "sovereign",
+  "name": "Sovereign",
+  "description": "Create your dynasty founder, grow your realm to an Empire, plot intrigues, and command tactical grid battles.",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-sovereign",
+  "category": "games",
+  "icon": {
+    "lucide": "Crown",
+    "sfSymbol": "crown",
+    "emoji": "👑"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "game",
+    "sovereign",
+    "4x",
+    "dynasty",
+    "strategy",
+    "tactical"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab"
+  ],
+  "dashboard": {
+    "section": "games",
+    "label": "Sovereign",
+    "order": 20,
+    "embedded": true,
+    "popoutWindowId": "sovereign"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-sovereign",
+        "title": "Sovereign",
+        "subtitle": "4X Dynastic Grand Strategy & Tactical Grid Battles (CK3 × Fire Emblem)",
+        "keywords": [
+          "game",
+          "sovereign",
+          "4x",
+          "dynasty",
+          "strategy",
+          "tactical"
+        ],
+        "icon": {
+          "emoji": "👑"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "sovereign"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "sovereign",
+      "label": "Sovereign",
+      "width": 1180,
+      "height": 780,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
